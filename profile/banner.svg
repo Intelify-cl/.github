@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="hb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A0E27"/>
+      <stop offset="55" stop-color="#0B1437"/>
+      <stop offset="100" stop-color="#141B3E"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" fill="url(#hb)"/>
+  <!-- neural decoration -->
+  <g opacity="0.5" stroke="#27345f" stroke-width="1.5" fill="none">
+    <path d="M840 60 L940 100 L1040 60 L1120 130"/>
+    <path d="M880 240 L980 200 L1080 250"/>
+    <path d="M940 100 L980 200"/>
+    <path d="M1040 60 L1080 250"/>
+  </g>
+  <g fill="#3B82F6"><circle cx="840" cy="60" r="5"/><circle cx="1040" cy="60" r="5"/><circle cx="1120" cy="130" r="5"/></g>
+  <g fill="#8B5CF6"><circle cx="940" cy="100" r="6"/><circle cx="980" cy="200" r="5"/><circle cx="880" cy="240" r="5"/><circle cx="1080" cy="250" r="5"/></g>
+
+  <rect x="80" y="96" width="6" height="128" rx="3" fill="url(#accent)"/>
+  <text x="110" y="150" fill="#FFFFFF" font-size="60" font-weight="800" letter-spacing="1">Intelify</text>
+  <text x="112" y="192" fill="#8FA0CC" font-size="22">IA · Automatización · Performance Marketing</text>
+  <text x="112" y="228" fill="#5E6B9C" font-size="16">Sistemas comerciales que captan, atienden y convierten — medibles de punta a punta.</text>
+</svg>

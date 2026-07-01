@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A0E27"/>
+      <stop offset="1" stop-color="#0B1437"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="600" rx="18" fill="url(#bg)"/>
+  <text x="40" y="60" fill="#E6EAF5" font-size="26" font-weight="700">Lo que construimos</text>
+  <text x="40" y="88" fill="#8FA0CC" font-size="15">Sistemas comerciales medibles de punta a punta.</text>
+
+  <!-- Row 1 -->
+  <g>
+    <rect x="40" y="120" width="360" height="210" rx="14" fill="#10183A" stroke="#1E2A54"/>
+    <rect x="40" y="120" width="360" height="6" rx="3" fill="#3B82F6"/>
+    <text x="66" y="168" fill="#E6EAF5" font-size="19" font-weight="700">Agentes de IA omnicanal</text>
+    <text x="66" y="200" fill="#9AA6C7" font-size="14">Atienden WhatsApp e Instagram 24/7,</text>
+    <text x="66" y="222" fill="#9AA6C7" font-size="14">califican y derivan — anclados a datos</text>
+    <text x="66" y="244" fill="#9AA6C7" font-size="14">reales, sin alucinar.</text>
+    <text x="66" y="300" fill="#5AA0F2" font-size="12.5">WhatsApp · Instagram · voz · memoria</text>
+  </g>
+  <g>
+    <rect x="420" y="120" width="360" height="210" rx="14" fill="#10183A" stroke="#1E2A54"/>
+    <rect x="420" y="120" width="360" height="6" rx="3" fill="#22D3EE"/>
+    <text x="446" y="168" fill="#E6EAF5" font-size="19" font-weight="700">Funnels de captación</text>
+    <text x="446" y="200" fill="#9AA6C7" font-size="14">Del anuncio al primer contacto en</text>
+    <text x="446" y="222" fill="#9AA6C7" font-size="14">minutos, con investigación del lead</text>
+    <text x="446" y="244" fill="#9AA6C7" font-size="14">por IA y ruteo inteligente.</text>
+    <text x="446" y="300" fill="#3FD0E0" font-size="12.5">Meta Ads · web · enriquecimiento IA</text>
+  </g>
+  <g>
+    <rect x="800" y="120" width="360" height="210" rx="14" fill="#10183A" stroke="#1E2A54"/>
+    <rect x="800" y="120" width="360" height="6" rx="3" fill="#F5B43C"/>
+    <text x="826" y="168" fill="#E6EAF5" font-size="19" font-weight="700">Motores de seguimiento</text>
+    <text x="826" y="200" fill="#9AA6C7" font-size="14">Cadencia inteligente con plantillas</text>
+    <text x="826" y="222" fill="#9AA6C7" font-size="14">aprobadas. Ningún lead se cae, y</text>
+    <text x="826" y="244" fill="#9AA6C7" font-size="14">todo queda medido.</text>
+    <text x="826" y="300" fill="#F6C667" font-size="12.5">seguimiento · recordatorios · alertas</text>
+  </g>
+
+  <!-- Row 2 -->
+  <g>
+    <rect x="40" y="360" width="360" height="210" rx="14" fill="#10183A" stroke="#1E2A54"/>
+    <rect x="40" y="360" width="360" height="6" rx="3" fill="#8B5CF6"/>
+    <text x="66" y="408" fill="#E6EAF5" font-size="19" font-weight="700">Contenido automático</text>
+    <text x="66" y="440" fill="#9AA6C7" font-size="14">Carruseles y blog SEO/GEO en piloto</text>
+    <text x="66" y="462" fill="#9AA6C7" font-size="14">automático, con control de calidad</text>
+    <text x="66" y="484" fill="#9AA6C7" font-size="14">por visión de IA.</text>
+    <text x="66" y="540" fill="#A385F5" font-size="12.5">Instagram · LinkedIn · blog</text>
+  </g>
+  <g>
+    <rect x="420" y="360" width="360" height="210" rx="14" fill="#10183A" stroke="#1E2A54"/>
+    <rect x="420" y="360" width="360" height="6" rx="3" fill="#34D399"/>
+    <text x="446" y="408" fill="#E6EAF5" font-size="19" font-weight="700">CRM &amp; tracking</text>
+    <text x="446" y="440" fill="#9AA6C7" font-size="14">Sincronización de CRM, tracking de</text>
+    <text x="446" y="462" fill="#9AA6C7" font-size="14">conversiones y dashboards en vivo</text>
+    <text x="446" y="484" fill="#9AA6C7" font-size="14">para decidir con datos.</text>
+    <text x="446" y="540" fill="#4BE0A8" font-size="12.5">HubSpot · Meta CAPI · dashboards</text>
+  </g>
+  <g>
+    <rect x="800" y="360" width="360" height="210" rx="14" fill="#10183A" stroke="#1E2A54"/>
+    <rect x="800" y="360" width="360" height="6" rx="3" fill="#F59E0B"/>
+    <text x="826" y="408" fill="#E6EAF5" font-size="19" font-weight="700">InmoSuite</text>
+    <text x="826" y="440" fill="#9AA6C7" font-size="14">Nuestro producto propio para el</text>
+    <text x="826" y="462" fill="#9AA6C7" font-size="14">vertical inmobiliario: captación y</text>
+    <text x="826" y="484" fill="#9AA6C7" font-size="14">atención especializada con IA.</text>
+    <text x="826" y="540" fill="#FBBF24" font-size="12.5">vertical inmobiliario</text>
+  </g>
+</svg>
